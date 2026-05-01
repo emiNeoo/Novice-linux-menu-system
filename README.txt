@@ -1,5 +1,4 @@
-Student Name: Emine Nur Arici
-Student ID: 21243510113
+
 
 File Structure for CMPE431 Assignment:
 - novice_menu.sh: Main entry point script. Handles flags and main menu routing.
